@@ -1,7 +1,7 @@
 """
 =============================================================================
 ISM2411 Lab 14 — Clean a Messy Sales CSV
-Author: Your Name
+Author: Khushi Desai
 Date: 2026-03-30
 
 SELF-ASSESSMENT ANSWERS:
